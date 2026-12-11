@@ -29,3 +29,6 @@ Aplicación de escritorio desarrollada en C# con Windows Forms para gestionar la
 
 ## Autor
 Proyecto académico – Ingeniería en Ciberseguridad.
+<img width="1057" height="932" alt="Captura de pantalla 2026-12-10 195041" src="https://github.com/user-attachments/assets/dc9f0854-c71e-4661-8e9d-a76c7afe35a7" />
+<img width="1101" height="1010" alt="Captura de pantalla 2026-12-10 194934" src="https://github.com/user-attachments/assets/b14a9454-a804-4295-8543-99de87fb25cb" />
+
